@@ -18,15 +18,18 @@ public class Labels {	public static void main(String[] args) {
 	label.setHorizontalTextPosition(label.CENTER);
 	label.setVerticalTextPosition(label.CENTER);
 	label.setForeground(Color.red);
-    label.setFont(new  Font("MV Boli", Font.BOLD, 20));
+    label.setFont(new  Font("MV Boli", Font.BOLD, 10));
 	label.setBorder(border);
 	label.setOpaque(true);
 	label.setIconTextGap(-25);
+	label.setVerticalAlignment(JLabel.CENTER); //set vertical position of icon+text within the label
+	label.setHorizontalAlignment(JLabel.CENTER);
 	
 	
 	jframe.add(label);
 	jframe.setVisible(true);
-	// jframe.setSize(420, 420);
+	jframe.setSize(420, 420);
+	jframe.setLayout(null);
 	jframe.setTitle("JFrame title");
 	jframe.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 	jframe.setResizable(false);

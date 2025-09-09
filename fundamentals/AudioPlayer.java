@@ -35,7 +35,7 @@ public class AudioPlayer {
                 	
                 	case "R" -> clip.setMicrosecondPosition(0);
                 	
-                	default -> System.out.println("Not a valid m ethod");
+                	default -> System.out.println("Not a valid method");
                 	}
                 }
             }

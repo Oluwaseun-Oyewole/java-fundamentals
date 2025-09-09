@@ -6,8 +6,7 @@ public class Array {
 ////		String [] cars = new String[5];	
 //		
 //		for(int car=0; car<cars.length; car++) {
-//			System.out.println(cars[car]);
-//			
+//			System.out.println(cars[car]);	
 //		}
 
 //		2D Arrays		

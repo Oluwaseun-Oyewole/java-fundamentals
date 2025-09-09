@@ -36,12 +36,12 @@
 
 - Strings, Arrays, Classes, etc.
 
-| Primitive               | Reference                   |
-| ----------------------- | --------------------------- |
-| store data              | stores an address           |
-| can only hold one value | can hold more than on value |
-| uses less memory        | uses more memory            |
-| fast                    | slower                      |
+| Primitive               | Reference                    |
+| ----------------------- | ---------------------------- |
+| store data              | stores an address            |
+| can only hold one value | can hold more than one value |
+| uses less memory        | uses more memory             |
+| fast                    | slower                       |
 
 ## note: reference data types has built-in functions for manipulations
 
@@ -78,3 +78,8 @@
       // Initialization code
   }
   ```
+
+<!-- The standard input is a data stream going into a program and supported by the operating system.-->
+<!-- ideally you will read data with System.in, process data, output data (System.out) -->
+<!-- a token is a piece of text surrounded by whitespace -->
+<!-- So we can say that the next() method locates and returns the next token, while the nextLine() reads all data till the end of the current line. -->

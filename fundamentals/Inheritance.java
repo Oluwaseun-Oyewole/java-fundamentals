@@ -26,7 +26,7 @@ class Dog extends Animal {
 
 //	Constructor
 	  public Dog(String name, int age) {
-// this refers to the parent class (Anima)
+// this refers to the parent class (Animal)
 	    super(name, age);
 	  }
 

@@ -4,7 +4,7 @@ import java.util.ArrayList;
 public class ArrayLists {
 
 	public static void main(String[] args) {
-//		ArrayList is re-sizeable unlike standard array and it only stores reference data types.
+//		ArrayList is re-sizeable array unlike standard array and it only stores reference data types.
 		ArrayList<String> food = new ArrayList<String>();
 		
 		food.add("Sphagetti");

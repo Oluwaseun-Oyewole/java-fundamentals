@@ -1,5 +1,9 @@
 package fundamentals;
 //Vehicle class (Superclass)
+
+
+// poly - many and morph - form
+// polymorphism is the ability of an object to identify as more than one type
 class Vehicle {
 private String brand;
 private String model;
@@ -20,10 +24,10 @@ public void displayDetails() {
 }
 
 //Car class (Subclass)
-class Carss extends Vehicle {
+class SubCar extends Vehicle {
 private int numberOfDoors;
 
-public Carss(String brand, String model, int numberOfDoors) {
+public SubCar(String brand, String model, int numberOfDoors) {
  super(brand, model);
  this.numberOfDoors = numberOfDoors;
 }
@@ -58,10 +62,9 @@ public void displayTruckDetails() {
  System.out.println("Payload capacity: " + payloadCapacity + " kg");
 }
 }
-
 public class Polymorphism {
 public static void main(String[] args) {
- Vehicle myCar = new Carss("Toyota", "Corolla", 4);
+ Vehicle myCar = new SubCar("Toyota", "Corolla", 4);
  Vehicle myTruck = new Truck("Ford", "F-150", 2000);
 
  myCar.honk(); 

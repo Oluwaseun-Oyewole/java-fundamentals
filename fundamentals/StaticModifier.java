@@ -30,7 +30,6 @@ class Person {
 }
 
 public class StaticModifier{
-
 	public static void main(String[] args) {
 		Person person = new Person("Seun", 60);
 		Person person1 = new Person("Sam", 80);

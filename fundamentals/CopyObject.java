@@ -8,7 +8,7 @@ class Animal {
 	    this.age=age;
 	  }	 
 
-    //   instantiate copy constructor 
+    //instantiate copy constructor 
     Animal(Animal a){
 		  this.copy(a);
 	  } 
